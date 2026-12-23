@@ -1,6 +1,6 @@
-# TOMORROW: Midnight Duel
+﻿# TOMORROW: Midnight Duel
 
-**An independent 2D fighting game developed by Yankı Demir.**
+**An independent 2D fighting game developed by YankÄ± Demir.**
 
 ![Unity](https://img.shields.io/badge/Unity-6.7-black)
 ![C#](https://img.shields.io/badge/C%23-Programming-512BD4)
@@ -12,7 +12,7 @@
 
 TOMORROW: Midnight Duel is an original 2D fighting game focused on fast-paced combat, advanced combos, unique character abilities and strategic gameplay.
 
-## Current Version — V0.4.0 Friends Alpha
+## Current Version â€” V0.4.0 Friends Alpha
 
 ### Features
 
@@ -25,6 +25,24 @@ TOMORROW: Midnight Duel is an original 2D fighting game focused on fast-paced co
 - Training Mode and Combo Trials.
 - Keyboard controls and Xbox controller mappings.
 - Custom character animations, visual effects and audio.
+
+
+## Screenshots
+
+### Character Selection
+![Character Selection](Screenshots/TOMORROW_04.jpg)
+
+### Combat and Training
+![Combat and Training](Screenshots/TOMORROW_05.jpg)
+
+### Title Screen
+![Title Screen](Screenshots/TOMORROW_01.jpg)
+
+### Main Menu
+![Main Menu](Screenshots/TOMORROW_02.jpg)
+
+### Credits and Licenses
+![Credits](Screenshots/TOMORROW_03.jpg)
 
 ## Technical Architecture
 
@@ -60,14 +78,15 @@ The Windows Friends Alpha distribution is being prepared.
 
 ## Developer
 
-**Yankı Demir**
+**YankÄ± Demir**
 
-Computer Engineering Student — Politecnico di Torino
+Computer Engineering Student â€” Politecnico di Torino
 
 [GitHub](https://github.com/kevinyankidemir) | [LinkedIn](https://www.linkedin.com/in/kevinyankidemir/)
 
 ## Copyright
 
-© 2026 Yankı Demir. All rights reserved for original game content. Third-party assets remain subject to their respective licenses.
+Â© 2026 YankÄ± Demir. All rights reserved for original game content. Third-party assets remain subject to their respective licenses.
 
 This repository is the official public showcase and distribution page. The game's development source code is maintained separately.
+
