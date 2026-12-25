@@ -1,18 +1,18 @@
 ﻿# TOMORROW: Midnight Duel
 
-**An independent 2D fighting game developed by YankÄ± Demir.**
+**An independent 2D fighting game developed by Yankı Demir.**
 
 ![Unity](https://img.shields.io/badge/Unity-6.7-black)
 ![C#](https://img.shields.io/badge/C%23-Programming-512BD4)
 ![Python](https://img.shields.io/badge/Python-Asset%20Pipeline-3776AB)
 ![Platform](https://img.shields.io/badge/Platform-Windows-blue)
-![Status](https://img.shields.io/badge/Status-Friends%20Alpha-orange)
+![Status](https://img.shields.io/badge/Status-Public%20Alpha-orange)
 
 ## About the Game
 
 TOMORROW: Midnight Duel is an original 2D fighting game focused on fast-paced combat, advanced combos, unique character abilities and strategic gameplay.
 
-## Current Version â€” V0.4.0 Friends Alpha
+## Current Version — V0.4.0 Public Alpha
 
 ### Features
 
@@ -58,9 +58,15 @@ TOMORROW: Midnight Duel is an original 2D fighting game focused on fast-paced co
 
 ## Download
 
-The Windows Friends Alpha distribution is being prepared.
+The first public alpha (v0.4.0) is available for free on 64-bit Windows.
 
-[View Releases](https://github.com/kevinyankidemir/TOMORROW/releases)
+[Download V0.4.0 Public Alpha](https://github.com/kevinyankidemir/TOMORROW/releases/tag/v0.4.0-alpha)
+
+1. Download `TOMORROW_v0.4_Public_Alpha.zip` from the release assets.
+2. Extract the ZIP into a folder.
+3. Run `TOMORROW - Midnight Duel.exe`.
+
+This is an early development release; bugs, balance issues and animation imperfections may occur. Physical Xbox controller testing is pending.
 
 ## Development Roadmap
 
@@ -78,15 +84,15 @@ The Windows Friends Alpha distribution is being prepared.
 
 ## Developer
 
-**YankÄ± Demir**
+**Yankı Demir**
 
-Computer Engineering Student â€” Politecnico di Torino
+Computer Engineering Student — Politecnico di Torino
 
 [GitHub](https://github.com/kevinyankidemir) | [LinkedIn](https://www.linkedin.com/in/kevinyankidemir/)
 
 ## Copyright
 
-Â© 2026 YankÄ± Demir. All rights reserved for original game content. Third-party assets remain subject to their respective licenses.
+© 2026 Yankı Demir. All rights reserved for original game content. Third-party assets remain subject to their respective licenses.
 
 This repository is the official public showcase and distribution page. The game's development source code is maintained separately.
 
